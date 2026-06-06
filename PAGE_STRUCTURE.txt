@@ -1,0 +1,244 @@
+═══════════════════════════════════════════════════════════════════════════
+                    NEW PORTFOLIO PAGE STRUCTURE
+═══════════════════════════════════════════════════════════════════════════
+
+NAVIGATION (STICKY - Always visible at top)
+┌─────────────────────────────────────────────────────────────────────────┐
+│ akhil    [Projects] [Skills] [Experience] [Education] [Contact]        │
+└─────────────────────────────────────────────────────────────────────────┘
+   ↓ Dynamic background on scroll
+   ↓ Smooth transitions
+
+═══════════════════════════════════════════════════════════════════════════
+
+1️⃣  HERO SECTION
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  LEFT COLUMN              │              RIGHT COLUMN                  │
+│  ─────────────────────────┼───────────────────────────────────────────  │
+│  "Akhil N K"              │  ┌─────────────────────────────────────┐   │
+│  "MCA Graduate |          │  │    PROFILE CARD                     │   │
+│   Full Stack Developer"   │  │  ┌──────────────────────────────┐   │   │
+│  "Building scalable..."   │  │  │         AN                   │   │   │
+│                           │  │  │      (Avatar)                │   │   │
+│  [Resume] [View Work]     │  │  ├──────────────────────────────┤   │   │
+│  [Contact]                │  │  │ Full Stack Developer         │   │   │
+│                           │  │  │ Specializing in web apps,    │   │   │
+│  GitHub | LinkedIn        │  │  │ security, AI/ML, IoT         │   │   │
+│                           │  │  ├──────────────────────────────┤   │   │
+│                           │  │  │ 8+  │  3+  │  MCA            │   │   │
+│                           │  │  │Projects Years Graduate        │   │   │
+│                           │  │  ├──────────────────────────────┤   │   │
+│                           │  │  │ [GitHub] [LinkedIn]          │   │   │
+│                           │  │  └──────────────────────────────┘   │   │
+│                           │  └─────────────────────────────────────┘   │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+2️⃣  FEATURED PROJECTS (NOW POSITION 2 - Right after Hero!)
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  Featured Projects                                                      │
+│  Subtitle about projects...                                            │
+│                                                                          │
+│  [All] [Security] [Industrial] [Recruitment] [IoT] [ML] ...           │
+│                                                                          │
+│  ┌──────────────────────────────┬──────────────────────────────┐       │
+│  │ PROJECT 1 (Large Card)       │ PROJECT 2 (Large Card)      │       │
+│  ├──────────────────────────────┼──────────────────────────────┤       │
+│  │ 🔴 Cybersecurity Platform    │ 🟠 Industrial Platform      │       │
+│  │                              │                              │       │
+│  │ "AI-Enhanced Vulnerability  │ "Industrial Management      │       │
+│  │  Assessment System"          │  Platform"                  │       │
+│  │                              │                              │       │
+│  │ Full description visible... │ Full description visible...  │       │
+│  │                              │                              │       │
+│  │ 🛡️  ⚡ 🐛 🔒                 │ 🏭 📦 📊 🏢                 │       │
+│  │                              │                              │       │
+│  │ [React] [Node] [FastAPI]    │ [MongoDB] [Express] [Node]  │       │
+│  │                              │                              │       │
+│  │ [GitHub] [Live Demo]        │ [GitHub] [Live Demo]        │       │
+│  └──────────────────────────────┴──────────────────────────────┘       │
+│                                                                          │
+│  ┌──────────────────────────────┬──────────────────────────────┐       │
+│  │ PROJECT 3                     │ PROJECT 4                   │       │
+│  │ ...more projects...           │ ...more projects...         │       │
+│  └──────────────────────────────┴──────────────────────────────┘       │
+│                                                                          │
+│  (Each project has unique gradient color for its category)             │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+3️⃣  SKILLS SECTION (Optimized)
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  Core Technologies                                                      │
+│  Key technologies and frameworks...                                     │
+│                                                                          │
+│  ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐                          │
+│  │ React  │ │ Node   │ │ Python │ │MongoDB │  (Icon Cards)            │
+│  └────────┘ └────────┘ └────────┘ └────────┘                          │
+│  ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐                          │
+│  │FastAPI │ │Security│ │   ML   │ │  IoT   │                          │
+│  └────────┘ └────────┘ └────────┘ └────────┘                          │
+│                                                                          │
+│  ┌─────────────────────────────────────────────────────────────────┐   │
+│  │ Full Stack Expertise                                            │   │
+│  ├─────────────────────────────────────────────────────────────────┤   │
+│  │ Frontend Dev      │  Backend Dev      │ Specializations        │   │
+│  │ React, HTML5,     │  Node, Express,   │ Security, CVE,        │   │
+│  │ CSS3, Tailwind    │  FastAPI, REST    │ ML, Vulnerability     │   │
+│  │                   │  APIs             │ Assessment             │   │
+│  │ Databases & Tools │                   │                        │   │
+│  │ MongoDB, MySQL,   │                   │                        │   │
+│  │ Postman, Git      │                   │                        │   │
+│  └─────────────────────────────────────────────────────────────────┘   │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+4️⃣  EXPERIENCE & GITHUB STATS
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  Experience & GitHub                                                   │
+│  Professional background and contributions                              │
+│                                                                          │
+│  ┌──────────────────────┬──────────────┬──────────────┐               │
+│  │ Work Experience      │   GitHub     │   Repos: 8+ │               │
+│  │                      │   Stats      │   Followers │               │
+│  │ Backend Developer    │              │   Following │               │
+│  │ Intern at            │ ┌──────────┐ │ ┌──────────┐│               │
+│  │ Leopard Tech Labs    │ │  📊      │ │ │  👥      ││               │
+│  │                      │ │  8+      │ │ │  20      ││               │
+│  │ • REST APIs          │ │ Repos    │ │ │ Followers││               │
+│  │ • MongoDB Schemas    │ └──────────┘ │ └──────────┘│               │
+│  │ • Frontend-Backend   │              │              │               │
+│  │ • API Testing        │ ┌──────────┐ │              │               │
+│  │                      │ │  🏆      │ │              │               │
+│  │                      │ │  10      │ │              │               │
+│  │                      │ │ Following│ │              │               │
+│  │                      │ └──────────┘ │              │               │
+│  └──────────────────────┴──────────────┴──────────────┘               │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+5️⃣  EDUCATION & ACHIEVEMENTS
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  LEFT: Education            │    RIGHT: Achievements                   │
+│  ───────────────────────────┼────────────────────────────────────      │
+│  🎓 Master of Computer      │  ✨ Principal's Honor List               │
+│     Applications            │     (MCA S2, S3, S4)                     │
+│  Amal Jyothi College       │                                           │
+│  Score: 82.3% ⭐          │  ✨ NASA Space Apps Challenge             │
+│  • Principal's Honor List   │     Participant                          │
+│                             │                                           │
+│  🎓 B.Sc Chemistry         │  ✨ NPTEL Certifications                 │
+│  St. Berchmans College     │     • Cloud Computing                     │
+│  Score: 60.9%              │     • IoT                                 │
+│                             │     • Human-Computer Interaction         │
+│                             │                                           │
+│                             │  ✨ MCA Student Council                 │
+│                             │     Representative                       │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+6️⃣  CONTACT SECTION (NEW!)
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  Let's Connect                                                          │
+│  Ready to collaborate or discuss opportunities?                        │
+│                                                                          │
+│  ┌────────────────┬────────────────┬────────────────┬────────────────┐ │
+│  │     EMAIL      │     PHONE      │     GITHUB     │    LINKEDIN    │ │
+│  ├────────────────┼────────────────┼────────────────┼────────────────┤ │
+│  │    📧 [RED]    │    📱 [GREEN]  │    💻 [GRAY]   │    💼 [BLUE]   │ │
+│  │                │                │                │                │ │
+│  │ Send me a      │ Call me        │ View my        │ Connect with   │ │
+│  │ message        │ directly       │ repositories   │ me             │ │
+│  │                │                │                │                │ │
+│  │ akhilnk...@    │ +91 7902...    │ @akhilstokes   │ Akhil N K      │ │
+│  │ gmail.com      │                │                │                │ │
+│  └────────────────┴────────────────┴────────────────┴────────────────┘ │
+│                                                                          │
+│  ┌──────────────────────────────────────────────────────────────────┐  │
+│  │  Let's Build Something Great                                     │  │
+│  │  Whether you're looking for a full-stack developer,            │  │
+│  │  cybersecurity expert, or AI/ML specialist...                  │  │
+│  │                                                                  │  │
+│  │  [Start a Conversation]                                        │  │
+│  └──────────────────────────────────────────────────────────────────┘  │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+7️⃣  FOOTER
+┌─────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  akhil              │ Navigation           │ 🔗 Connect               │
+│  Full Stack Dev &   │ • Projects           │ [GitHub] [LinkedIn]    │
+│  Cybersecurity      │ • Skills             │ [Email]                │
+│  Enthusiast         │ • Experience         │                        │
+│                     │ • Education          │                        │
+│                     │ • Contact            │                        │
+│                                                                          │
+│  ─────────────────────────────────────────────────────────────────────  │
+│  © 2024 Akhil N K. All rights reserved.    [↑ Back to Top]           │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+RESPONSIVE BEHAVIOR
+═══════════════════════════════════════════════════════════════════════════
+
+DESKTOP (1200px+)
+  • 2-column projects
+  • 3-column experience
+  • 4-column contact
+  • Full navigation visible
+
+TABLET (768px - 1200px)
+  • 1-column projects
+  • 2-column contact
+  • Adjusted spacing
+
+MOBILE (320px - 768px)
+  • 1-column everything
+  • Hamburger menu
+  • Full-width cards
+  • Touch-friendly
+
+═══════════════════════════════════════════════════════════════════════════
+
+KEY FEATURES
+═══════════════════════════════════════════════════════════════════════════
+
+✅ Sticky Navigation - Always visible, smooth transitions
+✅ Projects First - Featured immediately after Hero
+✅ Larger Cards - Better visual impact, more info visible
+✅ Profile Card - Professional appearance, quick stats
+✅ Category Colors - Unique gradient per project type
+✅ Icon Skills - Visual representation of technologies
+✅ GitHub Integration - Real stats fetched dynamically
+✅ Contact Section - 4 large cards with CTA
+✅ Premium Design - Looks like top developer portfolios
+✅ Fully Responsive - Perfect on all devices
+
+═══════════════════════════════════════════════════════════════════════════
+
+TOTAL PAGE LENGTH: ~2-3 minutes of scrolling on desktop
+
+Perfect for recruiter scanning in 2 minutes! ⚡
+
+═══════════════════════════════════════════════════════════════════════════
